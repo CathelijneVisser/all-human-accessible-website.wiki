@@ -11,4 +11,4 @@
 <p></p>
 
 <h2>Testen</h2>
-<p>Ik heb een lighthouse check gedaan. Die was in een keer 100%, dus daar hoefde ik niets aan te veranderen. </p>
+<p>Ik heb een lighthouse check gedaan. Die was in een keer 100%, dus daar hoefde ik niets aan te veranderen. Ik heb handmatig door mijne website heen getabt dat ging goed. Er zat focus op en het volgde een logische links naar rechts, boven naar onder volgorde.</p>
